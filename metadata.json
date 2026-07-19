@@ -1,0 +1,6 @@
+{
+  "name": "Antsirabe Hotels Connect",
+  "description": "La première plateforme digitale centralisée des hôtels d'Antsirabe, Madagascar. Réservez, comparez et gérez vos abonnements hôteliers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
